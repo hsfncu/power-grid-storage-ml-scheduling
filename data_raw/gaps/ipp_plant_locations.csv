@@ -1,0 +1,12 @@
+plant,operator,fuel,county_district,taipower_region,region_basis,source_location,source_region,retrieved
+和平,和平電力,煤,花蓮縣秀林鄉和平村,北,台電：引接宜蘭縣冬山超高壓變電所，歸北區,https://en.wikipedia.org/wiki/Hoping_Power_Plant,https://www.taipower.com.tw/d006/loadGraph/loadGraph/load_areas_.html,2026-11-27
+碧海（台電水力）,台電,水力,花蓮縣,北,台電：引接宜蘭縣冬山超高壓變電所，歸北區,8931 機組清單,https://www.taipower.com.tw/d006/loadGraph/loadGraph/load_areas_.html,2026-11-27
+麥寮發電廠,麥寮汽電,煤,雲林縣麥寮鄉,南,台電：引接嘉義縣嘉民超高壓變電所，歸南區（燃煤機組 2025 年底除役；2026-04 報導稱暫時啟用，待核對）,https://www.cna.com.tw/news/ahel/201804290079.aspx,https://www.taipower.com.tw/d006/loadGraph/loadGraph/load_areas_.html,2026-11-27
+麥寮塑化汽電共生廠,台塑化,汽電共生,雲林縣麥寮鄉,中,台電：引接南投縣中寮北超高壓開閉所，歸中區,https://www.taipower.com.tw/d006/loadGraph/loadGraph/load_areas_.html,https://www.taipower.com.tw/d006/loadGraph/loadGraph/load_areas_.html,2026-11-27
+海湖,長生電力,氣,桃園市蘆竹區,北,依電廠所在地,https://en.wikipedia.org/wiki/Ever_Power_IPP,依台電劃分原則（所在地）,2026-11-27
+國光,國光電力,氣,桃園市龜山區,北,依電廠所在地,https://en.wikipedia.org/wiki/Kuokuang_Power_Plant,依台電劃分原則（所在地）,2026-11-27
+新桃,新桃電力,氣,新竹縣關西鎮,北,依電廠所在地（新竹縣歸區待核對）,https://en.wikipedia.org/wiki/Hsintao_Power_Plant,依台電劃分原則（所在地）,2026-11-27
+星彰,星能電力,氣,彰化縣線西鄉,中,依電廠所在地,https://en.wikipedia.org/wiki/Hsingneng_Power_Plant,依台電劃分原則（所在地）,2026-11-27
+星元,星元電力,氣,彰化縣（彰濱工業區）,中,依電廠所在地,https://wikipedia.com/wiki/Hsingyuan_Power_Plant,依台電劃分原則（所在地）,2026-11-27
+嘉惠,嘉惠電力,氣,嘉義縣民雄鄉,南,依電廠所在地（嘉義縣歸區待核對）,https://en.wikipedia.org/wiki/Chiahui_Power_Corporation,依台電劃分原則（所在地）,2026-11-27
+豐德,森霸電力,氣,臺南市山上區,南,依電廠所在地,https://en.wikipedia.org/wiki/Sun_Ba_Power_Plant,依台電劃分原則（所在地）,2026-11-27

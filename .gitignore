@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+results/
+manuscript/
+data_raw/etp/
+*.json.full

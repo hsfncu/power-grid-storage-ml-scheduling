@@ -1,0 +1,668 @@
+{
+ "mode": "dev",
+ "S": 30,
+ "L": 2460,
+ "exceedance_stats": {
+  "CN": {
+   "days": 333,
+   "exc_hours": 429,
+   "excess_MW_mean": 463.7,
+   "excess_MW_median": 341.7,
+   "excess_MW_p90": 1053.0,
+   "excess_MW_max": 1816.6,
+   "share_hours_excess_le_250": 0.394,
+   "share_hours_excess_le_500": 0.639,
+   "share_hours_excess_le_1000": 0.872,
+   "daily_MWh_mean": 597.3,
+   "daily_MWh_mean_on_exc_days": 2340.1,
+   "daily_MWh_median_on_exc_days": 865.9,
+   "daily_MWh_p90_on_exc_days": 7120.4,
+   "exc_days": 85,
+   "hours_per_exc_day_mean": 5.05
+  },
+  "SC": {
+   "days": 333,
+   "exc_hours": 278,
+   "excess_MW_mean": 357.7,
+   "excess_MW_median": 269.0,
+   "excess_MW_p90": 771.7,
+   "excess_MW_max": 1386.6,
+   "share_hours_excess_le_250": 0.468,
+   "share_hours_excess_le_500": 0.719,
+   "share_hours_excess_le_1000": 0.971,
+   "daily_MWh_mean": 298.7,
+   "daily_MWh_mean_on_exc_days": 1170.0,
+   "daily_MWh_median_on_exc_days": 473.8,
+   "daily_MWh_p90_on_exc_days": 2542.0,
+   "exc_days": 85,
+   "hours_per_exc_day_mean": 3.27
+  },
+  "both_daily_MWh_mean": 896.0
+ },
+ "curve": {
+  "125|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 809.4,
+   "red_perfect": 86.6,
+   "redpct_perfect": 9.7,
+   "exc_fixed": 830.3,
+   "red_fixed": 65.6,
+   "redpct_fixed": 7.3,
+   "exc_SAA": 825.3,
+   "red_SAA": 70.6,
+   "redpct_SAA": 7.9,
+   "VC_fixed": 75.8,
+   "VC_SAA": 81.5,
+   "diff_SAA_minus_fixed": -5.0,
+   "ci7": [
+    -10.3,
+    1.1
+   ],
+   "discharge_perfect": 206.9,
+   "discharge_SAA": 569.5,
+   "fixed_rule": [
+    [
+     2,
+     11,
+     4
+    ],
+    [
+     2,
+     11,
+     4
+    ],
+    [
+     2,
+     11,
+     4
+    ]
+   ]
+  },
+  "125|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 787.6,
+   "red_perfect": 108.4,
+   "redpct_perfect": 12.1,
+   "exc_fixed": 814.5,
+   "red_fixed": 81.5,
+   "redpct_fixed": 9.1,
+   "exc_SAA": 802.0,
+   "red_SAA": 94.0,
+   "redpct_SAA": 10.5,
+   "VC_fixed": 75.2,
+   "VC_SAA": 86.8,
+   "diff_SAA_minus_fixed": -12.5,
+   "ci7": [
+    -22.7,
+    -1.4
+   ],
+   "discharge_perfect": 176.6,
+   "discharge_SAA": 629.3,
+   "fixed_rule": [
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ]
+   ]
+  },
+  "250|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 733.4,
+   "red_perfect": 162.6,
+   "redpct_perfect": 18.1,
+   "exc_fixed": 772.3,
+   "red_fixed": 123.7,
+   "redpct_fixed": 13.8,
+   "exc_SAA": 762.0,
+   "red_SAA": 133.9,
+   "redpct_SAA": 14.9,
+   "VC_fixed": 76.1,
+   "VC_SAA": 82.4,
+   "diff_SAA_minus_fixed": -10.2,
+   "ci7": [
+    -21.4,
+    2.4
+   ],
+   "discharge_perfect": 399.2,
+   "discharge_SAA": 1111.7,
+   "fixed_rule": [
+    [
+     2,
+     11,
+     4
+    ],
+    [
+     2,
+     11,
+     4
+    ],
+    [
+     2,
+     11,
+     4
+    ]
+   ]
+  },
+  "250|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 695.9,
+   "red_perfect": 200.0,
+   "redpct_perfect": 22.3,
+   "exc_fixed": 746.6,
+   "red_fixed": 149.3,
+   "redpct_fixed": 16.7,
+   "exc_SAA": 720.9,
+   "red_SAA": 175.1,
+   "redpct_SAA": 19.5,
+   "VC_fixed": 74.7,
+   "VC_SAA": 87.5,
+   "diff_SAA_minus_fixed": -25.7,
+   "ci7": [
+    -45.6,
+    -4.4
+   ],
+   "discharge_perfect": 334.4,
+   "discharge_SAA": 1223.3,
+   "fixed_rule": [
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ]
+   ]
+  },
+  "375|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 666.9,
+   "red_perfect": 229.1,
+   "redpct_perfect": 25.6,
+   "exc_fixed": 721.3,
+   "red_fixed": 174.7,
+   "redpct_fixed": 19.5,
+   "exc_SAA": 707.2,
+   "red_SAA": 188.8,
+   "redpct_SAA": 21.1,
+   "VC_fixed": 76.2,
+   "VC_SAA": 82.4,
+   "diff_SAA_minus_fixed": -14.1,
+   "ci7": [
+    -29.8,
+    3.9
+   ],
+   "discharge_perfect": 579.1,
+   "discharge_SAA": 1628.1,
+   "fixed_rule": [
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ]
+   ]
+  },
+  "375|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 618.0,
+   "red_perfect": 278.0,
+   "redpct_perfect": 31.0,
+   "exc_fixed": 690.7,
+   "red_fixed": 205.3,
+   "redpct_fixed": 22.9,
+   "exc_SAA": 652.9,
+   "red_SAA": 243.1,
+   "redpct_SAA": 27.1,
+   "VC_fixed": 73.8,
+   "VC_SAA": 87.5,
+   "diff_SAA_minus_fixed": -37.9,
+   "ci7": [
+    -70.3,
+    -4.6
+   ],
+   "discharge_perfect": 476.0,
+   "discharge_SAA": 1793.2,
+   "fixed_rule": [
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ]
+   ]
+  },
+  "500|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 608.0,
+   "red_perfect": 288.0,
+   "redpct_perfect": 32.1,
+   "exc_fixed": 676.4,
+   "red_fixed": 219.5,
+   "redpct_fixed": 24.5,
+   "exc_SAA": 658.0,
+   "red_SAA": 238.0,
+   "redpct_SAA": 26.6,
+   "VC_fixed": 76.2,
+   "VC_SAA": 82.6,
+   "diff_SAA_minus_fixed": -18.4,
+   "ci7": [
+    -39.4,
+    3.6
+   ],
+   "discharge_perfect": 748.5,
+   "discharge_SAA": 2123.6,
+   "fixed_rule": [
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ]
+   ]
+  },
+  "500|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 551.0,
+   "red_perfect": 345.0,
+   "redpct_perfect": 38.5,
+   "exc_fixed": 643.1,
+   "red_fixed": 252.9,
+   "redpct_fixed": 28.2,
+   "exc_SAA": 594.4,
+   "red_SAA": 301.6,
+   "redpct_SAA": 33.7,
+   "VC_fixed": 73.3,
+   "VC_SAA": 87.4,
+   "diff_SAA_minus_fixed": -48.8,
+   "ci7": [
+    -90.2,
+    -7.6
+   ],
+   "discharge_perfect": 602.3,
+   "discharge_SAA": 2337.8,
+   "fixed_rule": [
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ]
+   ]
+  },
+  "750|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 509.6,
+   "red_perfect": 386.4,
+   "redpct_perfect": 43.1,
+   "exc_fixed": 602.9,
+   "red_fixed": 293.0,
+   "redpct_fixed": 32.7,
+   "exc_SAA": 577.9,
+   "red_SAA": 318.1,
+   "redpct_SAA": 35.5,
+   "VC_fixed": 75.8,
+   "VC_SAA": 82.3,
+   "diff_SAA_minus_fixed": -25.1,
+   "ci7": [
+    -52.5,
+    6.2
+   ],
+   "discharge_perfect": 1042.9,
+   "discharge_SAA": 3064.1,
+   "fixed_rule": [
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ]
+   ]
+  },
+  "750|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 442.6,
+   "red_perfect": 453.4,
+   "redpct_perfect": 50.6,
+   "exc_fixed": 567.3,
+   "red_fixed": 328.6,
+   "redpct_fixed": 36.7,
+   "exc_SAA": 494.1,
+   "red_SAA": 401.9,
+   "redpct_SAA": 44.9,
+   "VC_fixed": 72.5,
+   "VC_SAA": 88.6,
+   "diff_SAA_minus_fixed": -73.2,
+   "ci7": [
+    -131.8,
+    -13.7
+   ],
+   "discharge_perfect": 815.6,
+   "discharge_SAA": 3363.3,
+   "fixed_rule": [
+    [
+     11,
+     3,
+     4
+    ],
+    [
+     11,
+     3,
+     4
+    ],
+    [
+     11,
+     3,
+     4
+    ]
+   ]
+  },
+  "1000|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 431.1,
+   "red_perfect": 464.8,
+   "redpct_perfect": 51.9,
+   "exc_fixed": 547.2,
+   "red_fixed": 348.7,
+   "redpct_fixed": 38.9,
+   "exc_SAA": 507.6,
+   "red_SAA": 388.4,
+   "redpct_SAA": 43.3,
+   "VC_fixed": 75.0,
+   "VC_SAA": 83.6,
+   "diff_SAA_minus_fixed": -39.7,
+   "ci7": [
+    -74.4,
+    2.6
+   ],
+   "discharge_perfect": 1299.1,
+   "discharge_SAA": 3948.9,
+   "fixed_rule": [
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ]
+   ]
+  },
+  "1000|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 358.4,
+   "red_perfect": 537.6,
+   "redpct_perfect": 60.0,
+   "exc_fixed": 512.9,
+   "red_fixed": 383.1,
+   "redpct_fixed": 42.8,
+   "exc_SAA": 416.5,
+   "red_SAA": 479.5,
+   "redpct_SAA": 53.5,
+   "VC_fixed": 71.3,
+   "VC_SAA": 89.2,
+   "diff_SAA_minus_fixed": -96.4,
+   "ci7": [
+    -169.8,
+    -18.4
+   ],
+   "discharge_perfect": 994.1,
+   "discharge_SAA": 4289.2,
+   "fixed_rule": [
+    [
+     11,
+     3,
+     4
+    ],
+    [
+     11,
+     3,
+     4
+    ],
+    [
+     11,
+     3,
+     4
+    ]
+   ]
+  },
+  "1500|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 299.6,
+   "red_perfect": 596.3,
+   "redpct_perfect": 66.6,
+   "exc_fixed": 463.0,
+   "red_fixed": 433.0,
+   "redpct_fixed": 48.3,
+   "exc_SAA": 395.5,
+   "red_SAA": 500.5,
+   "redpct_SAA": 55.9,
+   "VC_fixed": 72.6,
+   "VC_SAA": 83.9,
+   "diff_SAA_minus_fixed": -67.5,
+   "ci7": [
+    -120.0,
+    -8.2
+   ],
+   "discharge_perfect": 1736.0,
+   "discharge_SAA": 5530.5,
+   "fixed_rule": [
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ]
+   ]
+  },
+  "1500|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 234.6,
+   "red_perfect": 661.4,
+   "redpct_perfect": 73.8,
+   "exc_fixed": 441.1,
+   "red_fixed": 454.9,
+   "redpct_fixed": 50.8,
+   "exc_SAA": 303.3,
+   "red_SAA": 592.7,
+   "redpct_SAA": 66.1,
+   "VC_fixed": 68.8,
+   "VC_SAA": 89.6,
+   "diff_SAA_minus_fixed": -137.8,
+   "ci7": [
+    -243.4,
+    -26.6
+   ],
+   "discharge_perfect": 1263.7,
+   "discharge_SAA": 5866.4,
+   "fixed_rule": [
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ]
+   ]
+  },
+  "2000|N": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 199.1,
+   "red_perfect": 696.9,
+   "redpct_perfect": 77.8,
+   "exc_fixed": 416.3,
+   "red_fixed": 479.7,
+   "redpct_fixed": 53.5,
+   "exc_SAA": 312.1,
+   "red_SAA": 583.9,
+   "redpct_SAA": 65.2,
+   "VC_fixed": 68.8,
+   "VC_SAA": 83.8,
+   "diff_SAA_minus_fixed": -104.2,
+   "ci7": [
+    -183.0,
+    -20.4
+   ],
+   "discharge_perfect": 2021.8,
+   "discharge_SAA": 6806.2,
+   "fixed_rule": [
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ],
+    [
+     3,
+     11,
+     4
+    ]
+   ]
+  },
+  "2000|S": {
+   "days": 333,
+   "none": 896.0,
+   "exc_perfect": 140.8,
+   "red_perfect": 755.2,
+   "redpct_perfect": 84.3,
+   "exc_fixed": 408.6,
+   "red_fixed": 487.4,
+   "redpct_fixed": 54.4,
+   "exc_SAA": 221.2,
+   "red_SAA": 674.7,
+   "redpct_SAA": 75.3,
+   "VC_fixed": 64.5,
+   "VC_SAA": 89.3,
+   "diff_SAA_minus_fixed": -187.3,
+   "ci7": [
+    -322.9,
+    -48.4
+   ],
+   "discharge_perfect": 1461.5,
+   "discharge_SAA": 7056.9,
+   "fixed_rule": [
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ],
+    [
+     11,
+     2,
+     4
+    ]
+   ]
+  }
+ }
+}

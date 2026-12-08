@@ -1,0 +1,34 @@
+{
+ "N": {
+  "days": 150,
+  "fixed_rule": "(2, 11, 4)",
+  "E_none": 3284.2,
+  "E_perfect": 2537.8,
+  "E_fixed": 2726.1,
+  "E_conventional": 3444.5,
+  "VC_fixed": 74.8,
+  "VC_conventional": -21.5,
+  "conv_minus_none": 160.3,
+  "conv_minus_none_ci7": [
+   119.7,
+   221.1
+  ],
+  "days_conv_worse_than_none": 73
+ },
+ "S": {
+  "days": 150,
+  "fixed_rule": "(11, 2, 4)",
+  "E_none": 3284.2,
+  "E_perfect": 2520.1,
+  "E_fixed": 2825.4,
+  "E_conventional": 3038.2,
+  "VC_fixed": 60.0,
+  "VC_conventional": 32.2,
+  "conv_minus_none": -246.0,
+  "conv_minus_none_ci7": [
+   -367.9,
+   -154.4
+  ],
+  "days_conv_worse_than_none": 4
+ }
+}

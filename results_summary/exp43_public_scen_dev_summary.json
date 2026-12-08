@@ -1,0 +1,204 @@
+{
+ "main|N": {
+  "days": 333,
+  "none": 896.0,
+  "perfect": 608.0,
+  "VC_LP_int80": 69.7,
+  "diff_LP_int80_minus_fixed": 18.8,
+  "ci7_LP_int80_minus_fixed": [
+   1.8,
+   38.2
+  ],
+  "VC_LP_point": 36.3,
+  "diff_LP_point_minus_fixed": 114.9,
+  "ci7_LP_point_minus_fixed": [
+   79.1,
+   158.0
+  ],
+  "VC_SAA": 81.2,
+  "diff_SAA_minus_fixed": -14.3,
+  "ci7_SAA_minus_fixed": [
+   -34.8,
+   9.5
+  ],
+  "VC_SAA_S10": 74.8,
+  "diff_SAA_S10_minus_fixed": 4.2,
+  "ci7_SAA_S10_minus_fixed": [
+   -15.5,
+   28.7
+  ],
+  "VC_SAA_S100": 83.4,
+  "diff_SAA_S100_minus_fixed": -20.7,
+  "ci7_SAA_S100_minus_fixed": [
+   -41.1,
+   2.6
+  ],
+  "VC_SAA_S200": 83.4,
+  "diff_SAA_S200_minus_fixed": -20.6,
+  "ci7_SAA_S200_minus_fixed": [
+   -40.8,
+   2.4
+  ],
+  "VC_SAA_cond": 79.9,
+  "diff_SAA_cond_minus_fixed": -10.5,
+  "ci7_SAA_cond_minus_fixed": [
+   -28.7,
+   10.5
+  ],
+  "VC_SAA_corr_raw": 80.3,
+  "diff_SAA_corr_raw_minus_fixed": -11.7,
+  "ci7_SAA_corr_raw_minus_fixed": [
+   -33.1,
+   12.2
+  ],
+  "VC_SAA_indep": 79.8,
+  "diff_SAA_indep_minus_fixed": -10.1,
+  "ci7_SAA_indep_minus_fixed": [
+   -28.0,
+   12.2
+  ],
+  "VC_SAA_seed1": 80.7,
+  "diff_SAA_seed1_minus_fixed": -12.9,
+  "ci7_SAA_seed1_minus_fixed": [
+   -33.7,
+   10.7
+  ],
+  "VC_SAA_seed2": 80.4,
+  "diff_SAA_seed2_minus_fixed": -12.1,
+  "ci7_SAA_seed2_minus_fixed": [
+   -31.3,
+   10.9
+  ],
+  "VC_SAA_seed3": 82.4,
+  "diff_SAA_seed3_minus_fixed": -17.8,
+  "ci7_SAA_seed3_minus_fixed": [
+   -38.9,
+   4.0
+  ],
+  "VC_SAA_seed4": 82.2,
+  "diff_SAA_seed4_minus_fixed": -17.2,
+  "ci7_SAA_seed4_minus_fixed": [
+   -38.8,
+   6.3
+  ],
+  "VC_fixed": 76.2
+ },
+ "main|S": {
+  "days": 333,
+  "none": 896.0,
+  "perfect": 551.0,
+  "VC_LP_int80": 74.4,
+  "diff_LP_int80_minus_fixed": -3.9,
+  "ci7_LP_int80_minus_fixed": [
+   -36.9,
+   30.6
+  ],
+  "VC_LP_point": 31.5,
+  "diff_LP_point_minus_fixed": 144.4,
+  "ci7_LP_point_minus_fixed": [
+   100.9,
+   195.3
+  ],
+  "VC_SAA": 87.8,
+  "diff_SAA_minus_fixed": -49.9,
+  "ci7_SAA_minus_fixed": [
+   -90.8,
+   -9.0
+  ],
+  "VC_SAA_S10": 81.8,
+  "diff_SAA_S10_minus_fixed": -29.4,
+  "ci7_SAA_S10_minus_fixed": [
+   -65.2,
+   9.1
+  ],
+  "VC_SAA_S100": 89.4,
+  "diff_SAA_S100_minus_fixed": -55.6,
+  "ci7_SAA_S100_minus_fixed": [
+   -93.4,
+   -15.6
+  ],
+  "VC_SAA_S200": 89.9,
+  "diff_SAA_S200_minus_fixed": -57.3,
+  "ci7_SAA_S200_minus_fixed": [
+   -101.4,
+   -16.5
+  ],
+  "VC_SAA_cond": 85.8,
+  "diff_SAA_cond_minus_fixed": -43.2,
+  "ci7_SAA_cond_minus_fixed": [
+   -81.6,
+   -1.7
+  ],
+  "VC_SAA_corr_raw": 87.6,
+  "diff_SAA_corr_raw_minus_fixed": -49.5,
+  "ci7_SAA_corr_raw_minus_fixed": [
+   -86.8,
+   -5.7
+  ],
+  "VC_SAA_indep": 86.4,
+  "diff_SAA_indep_minus_fixed": -45.1,
+  "ci7_SAA_indep_minus_fixed": [
+   -81.6,
+   -6.5
+  ],
+  "VC_SAA_seed1": 85.8,
+  "diff_SAA_seed1_minus_fixed": -43.3,
+  "ci7_SAA_seed1_minus_fixed": [
+   -81.8,
+   -2.0
+  ],
+  "VC_SAA_seed2": 86.9,
+  "diff_SAA_seed2_minus_fixed": -46.9,
+  "ci7_SAA_seed2_minus_fixed": [
+   -88.6,
+   -5.2
+  ],
+  "VC_SAA_seed3": 88.1,
+  "diff_SAA_seed3_minus_fixed": -51.2,
+  "ci7_SAA_seed3_minus_fixed": [
+   -90.6,
+   -10.5
+  ],
+  "VC_SAA_seed4": 87.3,
+  "diff_SAA_seed4_minus_fixed": -48.5,
+  "ci7_SAA_seed4_minus_fixed": [
+   -88.7,
+   -6.0
+  ],
+  "VC_fixed": 73.3
+ },
+ "scenario_diagnostics": {
+  "cond": {
+   "pit_exc_in_10_90": 0.892,
+   "pit_maxCN_in_10_90": 0.724,
+   "ac1_real": 0.76,
+   "ac1_scen": 0.746,
+   "xcor_real": 0.299,
+   "xcor_scen": 0.335
+  },
+  "corr_raw": {
+   "pit_exc_in_10_90": 0.883,
+   "pit_maxCN_in_10_90": 0.76,
+   "ac1_real": 0.76,
+   "ac1_scen": 0.734,
+   "xcor_real": 0.299,
+   "xcor_scen": 0.333
+  },
+  "corr_scaled": {
+   "pit_exc_in_10_90": 0.904,
+   "pit_maxCN_in_10_90": 0.742,
+   "ac1_real": 0.76,
+   "ac1_scen": 0.734,
+   "xcor_real": 0.299,
+   "xcor_scen": 0.333
+  },
+  "indep": {
+   "pit_exc_in_10_90": 0.58,
+   "pit_maxCN_in_10_90": 0.345,
+   "ac1_real": 0.76,
+   "ac1_scen": -0.042,
+   "xcor_real": 0.299,
+   "xcor_scen": -0.001
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "main|N": {
+  "days": 333,
+  "none": 896.0,
+  "perfect": 608.0,
+  "VC_LP_int80": 68.8,
+  "diff_LP_int80_minus_fixed": 21.4,
+  "ci7_LP_int80_minus_fixed": [
+   4.7,
+   40.9
+  ],
+  "VC_LP_point": 36.5,
+  "diff_LP_point_minus_fixed": 114.4,
+  "ci7_LP_point_minus_fixed": [
+   78.3,
+   156.9
+  ],
+  "VC_SAA": 81.8,
+  "diff_SAA_minus_fixed": -16.0,
+  "ci7_SAA_minus_fixed": [
+   -36.4,
+   7.1
+  ],
+  "VC_fixed": 76.2
+ },
+ "main|S": {
+  "days": 333,
+  "none": 896.0,
+  "perfect": 551.0,
+  "VC_LP_int80": 73.8,
+  "diff_LP_int80_minus_fixed": -1.9,
+  "ci7_LP_int80_minus_fixed": [
+   -34.1,
+   33.0
+  ],
+  "VC_LP_point": 31.8,
+  "diff_LP_point_minus_fixed": 143.1,
+  "ci7_LP_point_minus_fixed": [
+   100.9,
+   193.1
+  ],
+  "VC_SAA": 87.7,
+  "diff_SAA_minus_fixed": -49.7,
+  "ci7_SAA_minus_fixed": [
+   -90.8,
+   -7.8
+  ],
+  "VC_fixed": 73.3
+ },
+ "scenario_diagnostics": {
+  "corr_scaled": {
+   "pit_exc_in_10_90": 0.91,
+   "pit_maxCN_in_10_90": 0.739,
+   "ac1_real": 0.76,
+   "ac1_scen": 0.734,
+   "xcor_real": 0.299,
+   "xcor_scen": 0.334
+  }
+ }
+}
